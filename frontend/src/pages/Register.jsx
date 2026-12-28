@@ -26,13 +26,13 @@ function Register() {
         setLoading(true);
 
         try {
-            const response = await fetch("https://stayease-backend-0epo.onrender.com/api/auth/register", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify(formData)
-            });
+          const response = await fetch("https://stayease-backend-0epo.onrender.com/api/auth/register", {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify(formData)
+});
 
             const data = await response.json();
 
