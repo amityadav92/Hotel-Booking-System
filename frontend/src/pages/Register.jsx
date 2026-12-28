@@ -26,7 +26,7 @@ function Register() {
         setLoading(true);
 
         try {
-            const response = await fetch("https://stayease-backend-0epo.onrender.com", {
+            const response = await fetch("https://stayease-backend-0epo.onrender.com/api/auth/register", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
