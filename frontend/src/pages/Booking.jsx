@@ -23,8 +23,8 @@ function Booking() {
         const fetchData = async () => {
             try {
                 const [hotelResponse, roomResponse] = await Promise.all([
-                    fetch(`http://localhost:5000/api/hotels/${id}`),
-                    fetch("http://localhost:5000/api/rooms")
+                    fetch(`https://stayease-backend-0epo.onrender.com/api/hotels/${id}`),
+                    fetch("https://stayease-backend-0epo.onrender.com/api/rooms")
                 ]);
 
                 const hotelData = await hotelResponse.json();
@@ -114,7 +114,7 @@ function Booking() {
             // Create Booking
 
             const bookingResponse = await fetch(
-                "http://localhost:5000/api/bookings",
+                "https://stayease-backend-0epo.onrender.com/api/bookings",
                 {
                     method: "POST",
                     headers: {
@@ -144,7 +144,7 @@ function Booking() {
             // Process Payment
 
             const paymentResponse = await fetch(
-                "http://localhost:5000/api/payments/create",
+                "https://stayease-backend-0epo.onrender.com/api/payments/create",
                 {
                     method: "POST",
                     headers: {

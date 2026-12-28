@@ -20,7 +20,7 @@ function PaymentReceipt() {
                 const token = localStorage.getItem("token");
 
                 const response = await fetch(
-                    `http://localhost:5000/api/payments/receipt/${id}`,
+                    `https://stayease-backend-0epo.onrender.com/api/payments/receipt/${id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -57,7 +57,7 @@ function PaymentReceipt() {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                `http://localhost:5000/api/payments/download-receipt/${id}`,
+                `https://stayease-backend-0epo.onrender.com/api/payments/download-receipt/${id}`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`

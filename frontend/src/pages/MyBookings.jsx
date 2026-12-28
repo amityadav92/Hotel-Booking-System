@@ -14,7 +14,7 @@ function MyBookings() {
       const token = localStorage.getItem("token")
 
       const response = await fetch(
-        "http://localhost:5000/api/bookings/my-bookings",
+        "https://stayease-backend-0epo.onrender.com/api/bookings/my-bookings",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -58,7 +58,7 @@ function MyBookings() {
       const token = localStorage.getItem("token")
 
       const response = await fetch(
-        `http://localhost:5000/api/bookings/${bookingId}/cancel`,
+        `https://stayease-backend-0epo.onrender.com/api/bookings/${bookingId}/cancel`,
         {
           method: "PATCH",
           headers: {

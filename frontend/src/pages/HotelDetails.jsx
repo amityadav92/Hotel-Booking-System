@@ -12,9 +12,9 @@ function HotelDetails() {
     useEffect(() => {
         const fetchHotel = async () => {
             try {
-                const response = await fetch(
-                    `http://localhost:5000/api/hotels/${id}`
-                );
+const response = await fetch(
+    `https://stayease-backend-0epo.onrender.com/api/hotels/${id}`
+);
 
                 if (!response.ok) {
                     throw new Error("Hotel not found");
