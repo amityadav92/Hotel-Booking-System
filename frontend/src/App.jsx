@@ -42,9 +42,9 @@ function App() {
 
       try {
 
-        const response = await fetch(
-          "http://localhost:5000/api/hotels"
-        )
+    const response = await fetch(
+  "https://stayease-backend-0epo.onrender.com/api/hotels"
+)
 
         if (!response.ok) {
           throw new Error("Failed to fetch hotels")
