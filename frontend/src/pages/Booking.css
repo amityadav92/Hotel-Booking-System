@@ -1,0 +1,333 @@
+.booking-page {
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+.booking-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.booking-logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #172554;
+    text-decoration: none;
+}
+
+.booking-logo span {
+    color: #2563eb;
+}
+
+.booking-navbar a:last-child {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.booking-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.booking-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.booking-heading h1 {
+    color: #172554;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.booking-heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.booking-page .booking-card {
+    width: 100%;
+    min-width: 0;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.booking-hotel-info {
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.booking-hotel-info h2 {
+    color: #172554;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.booking-hotel-info p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.booking-page .booking-card form label {
+    display: block;
+    margin: 18px 0 9px;
+    color: #334155;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.booking-page .booking-card form select,
+.booking-page .booking-card form input {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #172554;
+    font-size: 14px;
+}
+
+.booking-page .booking-card form select:focus,
+.booking-page .booking-card form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.selected-room {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.selected-room img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.selected-room h3 {
+    color: #172554;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.selected-room p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 5px;
+}
+
+.booking-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.booking-form-row > div {
+    min-width: 0;
+}
+
+.booking-summary {
+    margin-top: 25px;
+    padding: 20px;
+    background: #eff6ff;
+    border-radius: 10px;
+}
+
+.booking-summary p {
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+.booking-summary h2 {
+    color: #1d4ed8;
+    font-size: 24px;
+    overflow-wrap: anywhere;
+}
+
+.payment-section {
+    margin-top: 28px;
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.payment-section h3 {
+    color: #172554;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.payment-section p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.booking-error,
+.booking-success {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.booking-error {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.booking-success {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.confirm-booking-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    border: none;
+    border-radius: 9px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.confirm-booking-btn:hover:not(:disabled) {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.confirm-booking-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.booking-message {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    color: #172554;
+}
+
+@media (max-width: 1024px) {
+    .booking-container {
+        max-width: 750px;
+    }
+
+    .booking-page .booking-card {
+        padding: 28px;
+    }
+}
+
+@media (max-width: 767px) {
+    .booking-navbar {
+        padding: 16px 5%;
+        gap: 10px;
+    }
+
+    .booking-logo {
+        font-size: 23px;
+    }
+
+    .booking-navbar a:last-child {
+        font-size: 13px;
+    }
+
+    .booking-container {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .booking-heading h1 {
+        font-size: 27px;
+    }
+
+    .booking-heading p {
+        font-size: 14px;
+    }
+
+    .booking-page .booking-card {
+        padding: 20px 16px;
+        border-radius: 12px;
+    }
+
+    .booking-hotel-info h2 {
+        font-size: 21px;
+    }
+
+    .booking-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .selected-room {
+        padding: 14px;
+    }
+
+    .selected-room img {
+        height: 170px;
+    }
+
+    .booking-summary {
+        padding: 16px;
+    }
+
+    .booking-summary h2 {
+        font-size: 21px;
+    }
+
+    .payment-section {
+        padding: 17px;
+    }
+
+    .confirm-booking-btn {
+        padding: 14px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .booking-logo {
+        font-size: 20px;
+    }
+
+    .booking-navbar a:last-child {
+        font-size: 12px;
+    }
+
+    .booking-heading h1 {
+        font-size: 23px;
+    }
+
+    .booking-page .booking-card {
+        padding: 16px 12px;
+    }
+
+    .booking-summary h2 {
+        font-size: 19px;
+    }
+}

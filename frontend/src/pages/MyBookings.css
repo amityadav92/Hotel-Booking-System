@@ -1,0 +1,232 @@
+.my-bookings {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+    background: #f8fafc;
+    overflow-x: hidden;
+}
+
+.bookings-header {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+}
+
+.bookings-header h1 {
+    color: #172554;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.bookings-header p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.bookings-list {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.my-bookings .booking-card {
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.booking-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.booking-info > div {
+    min-width: 0;
+}
+
+.booking-info h2 {
+    font-size: 22px;
+    color: #172554;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.booking-info p {
+    color: #64748b;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.booking-status {
+    flex-shrink: 0;
+    padding: 8px 13px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.booking-status.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.booking-status.cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.booking-status.confirmed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.my-bookings .booking-details {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    padding: 25px 0;
+}
+
+.my-bookings .booking-details > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.my-bookings .booking-details span {
+    display: block;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+.my-bookings .booking-details h4 {
+    color: #172554;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.cancel-booking-btn {
+    width: auto;
+    max-width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #ef4444;
+    border-radius: 8px;
+    background: white;
+    color: #dc2626;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cancel-booking-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+.empty-bookings {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 45px 15px;
+    text-align: center;
+    background: white;
+    border-radius: 14px;
+}
+
+.empty-bookings h2 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.empty-bookings p {
+    color: #64748b;
+}
+
+@media (max-width: 1024px) {
+    .my-bookings .booking-details {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .my-bookings {
+        padding: 25px 14px 50px;
+    }
+
+    .bookings-header {
+        margin-bottom: 22px;
+    }
+
+    .bookings-header h1 {
+        font-size: 26px;
+    }
+
+    .bookings-header p {
+        font-size: 14px;
+    }
+
+    .my-bookings .booking-card {
+        padding: 18px 14px;
+    }
+
+    .booking-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .booking-info h2 {
+        font-size: 20px;
+    }
+
+    .my-bookings .booking-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 12px;
+        padding: 22px 0;
+    }
+
+    .my-bookings .booking-details h4 {
+        font-size: 14px;
+    }
+
+    .cancel-booking-btn {
+        width: 100%;
+        padding: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .my-bookings {
+        padding: 20px 12px 40px;
+    }
+
+    .my-bookings .booking-card {
+        padding: 15px 12px;
+    }
+
+    .my-bookings .booking-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 8px;
+    }
+
+    .my-bookings .booking-details span {
+        font-size: 11px;
+    }
+
+    .my-bookings .booking-details h4 {
+        font-size: 13px;
+    }
+}

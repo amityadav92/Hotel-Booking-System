@@ -1,0 +1,332 @@
+.details-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+
+.details-navbar {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 7%;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.details-logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #172554;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.details-logo span {
+    color: #2563eb;
+}
+
+.back-home {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* Details Container */
+
+.details-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 45px;
+    align-items: center;
+}
+
+/* Hotel Image */
+
+.details-image {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #e2e8f0;
+}
+
+.details-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Hotel Content */
+
+.details-content {
+    width: 100%;
+    min-width: 0;
+}
+
+.details-tag {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.details-content h1 {
+    margin: 18px 0 12px;
+    font-size: 38px;
+    color: #172554;
+    overflow-wrap: anywhere;
+}
+
+.details-location {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+.details-rating {
+    display: inline-block;
+    padding: 9px 15px;
+    background: #fef3c7;
+    color: #92400e;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Description */
+
+.details-description {
+    margin-top: 28px;
+}
+
+.details-description h3 {
+    color: #172554;
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.details-description p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* Hotel Information */
+
+.details-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.details-info div {
+    min-width: 0;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.details-info span {
+    display: block;
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.details-info h3 {
+    color: #172554;
+    font-size: 22px;
+    overflow-wrap: anywhere;
+}
+
+/* Book Button */
+
+.book-now-btn {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.book-now-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Loading and Error */
+
+.details-message {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    text-align: center;
+    color: #172554;
+}
+
+.details-message a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .details-container {
+        gap: 25px;
+        margin: 40px auto;
+        padding: 0 30px;
+    }
+
+    .details-image {
+        height: 380px;
+    }
+
+    .details-content h1 {
+        font-size: 32px;
+    }
+
+    .details-info {
+        gap: 10px;
+    }
+
+    .details-info div {
+        padding: 15px;
+    }
+
+    .details-info h3 {
+        font-size: 19px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+    .details-navbar {
+        padding: 16px 20px;
+        min-height: 65px;
+    }
+
+    .details-logo {
+        font-size: 23px;
+    }
+
+    .back-home {
+        font-size: 13px;
+    }
+
+    .details-container {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        margin: 25px auto;
+        gap: 25px;
+    }
+
+    .details-image {
+        height: 300px;
+        border-radius: 14px;
+    }
+
+    .details-content h1 {
+        font-size: 29px;
+    }
+
+    .details-location {
+        font-size: 14px;
+    }
+
+    .details-description {
+        margin-top: 22px;
+    }
+
+    .details-description h3 {
+        font-size: 19px;
+    }
+
+    .details-description p {
+        font-size: 14px;
+    }
+
+    .details-info {
+        gap: 12px;
+        margin: 22px 0;
+    }
+
+    .details-info div {
+        padding: 15px;
+    }
+
+    .details-info h3 {
+        font-size: 18px;
+    }
+
+    .book-now-btn {
+        padding: 14px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+    .details-navbar {
+        padding: 15px;
+    }
+
+    .details-logo {
+        font-size: 20px;
+    }
+
+    .back-home {
+        font-size: 12px;
+    }
+
+    .details-container {
+        padding: 0 15px;
+        gap: 20px;
+    }
+
+    .details-image {
+        height: 220px;
+    }
+
+    .details-content h1 {
+        font-size: 25px;
+    }
+
+    .details-info {
+        grid-template-columns: 1fr;
+    }
+
+    .details-info div {
+        padding: 16px;
+    }
+}
